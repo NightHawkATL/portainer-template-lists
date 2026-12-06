@@ -6,6 +6,8 @@ All you have to do is copy the URL and add it to the "App Templates" URL in sett
 
 
 
+BrowserBox (license required; free 14-day evaluation for validated organizations): https://raw.githubusercontent.com/BrowserBox/portainer-templates/main/templates.json
+
 Portainer default: https://raw.githubusercontent.com/portainer/templates/master/templates-2.0.json
 
 Pi-Hosted (ARM32): https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/template/portainer-v2-arm32.json
